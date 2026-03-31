@@ -1,4 +1,4 @@
-# C06---Exercicio-Pratico
+# C06 - Exercício Prático
 Repositório do Exercício Prático da Matéria de Programação Orientada a Objetos (C06)
 
   - Nome: Nathan Bispo de Aguiar
