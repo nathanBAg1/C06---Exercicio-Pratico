@@ -1,2 +1,6 @@
 # C06---Exercicio-Pratico
 Repositório do Exercício Prático da Matéria de Programação Orientada a Objetos (C06)
+
+  - Nome: Nathan Bispo de Aguiar
+  - Curso: Engenharia de Software (GES)
+  - Matrícula: 650
